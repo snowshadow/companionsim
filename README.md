@@ -8,7 +8,7 @@ CompanionSim 是一个 **AI Native** 的虚拟陪伴与角色扮演模拟器。
 
 人回到看板上看结果，并做标注：纳入回归、驳回，或标成无法判定。传统后台里要人自己填写的大段表单和描述，在这里交给本地 agent。
 
-许可证：[Apache-2.0](LICENSE)。
+许可证：[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)（[MITNC-1.0](https://github.com/the-shop/mitnc)）。
 
 ## 它在做什么
 
@@ -120,4 +120,4 @@ npm run dev
 
 ## 许可证
 
-[Apache License 2.0](LICENSE)。
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)（[MITNC-1.0](https://github.com/the-shop/mitnc)）。
